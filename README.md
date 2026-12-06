@@ -6,6 +6,8 @@ Near misses happen on job sites every day, and almost none get reported. Writing
 
 We built it in a weekend at natHacks 2026 in Edmonton.
 
+https://github.com/user-attachments/assets/30b804e8-64cf-428a-90c6-4621299c455e
+
 ## How it works
 
 A small kit clips onto the hat: a Raspberry Pi, a camera, two ultrasonic sensors facing backward, a motion sensor, and a vibration motor on each side.
@@ -64,6 +66,10 @@ To run it on a real hat, see [PI-BRINGUP.md](docs/PI-BRINGUP.md). For hosting, s
 ## Limits
 
 This is a prototype. Detection is tuned on a small number of test falls, so it will miss some events and flag others that weren't real. The hat has no contact sensor, so a near miss is reported as the likely cause of a fall, never a confirmed strike. And it detects falls; it doesn't prevent them. Every report is a draft for a competent person to review, not a compliance filing.
+
+## Here is a DEMO of what Argus looked like!
+
+https://github.com/user-attachments/assets/24f61f2e-f5c6-416e-a2f5-868f049ac92e
 
 ## Team
 
